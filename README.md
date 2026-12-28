@@ -35,7 +35,7 @@ I enjoy building systems where algorithms, infrastructure and application archit
 ```text
 Education  : B.Tech Computer Engineering · VIT Pune
 CGPA       : 9.32
-Interests  : Systems, backend, infrastructure, applied AI
+Interests  : Backend Development, Scalable & Maintainable Systems, Infrastructure & Deployment, Applied AI
 Approach   : Understand → Build → Measure → Refine
 ```
 
@@ -79,33 +79,10 @@ Docker Compose · systemd · CI/CD · HTTPX · pytest-asyncio · LRU caching · 
 
 RAG · ChromaDB · FAISS · asynchronous AI pipelines · vector retrieval
 
-![React](https://img.shields.io/badge/React-151922?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-151922?style=flat-square&logo=nextdotjs&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-151922?style=flat-square&logo=threedotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-151922?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Flutter](https://img.shields.io/badge/Flutter-151922?style=flat-square&logo=flutter&logoColor=54C5F8)
-
-## 04 / Research & publications
-
-- **[Sign Language Recognition: A Real-Time Solution for Inclusive Communication](https://doi.org/10.4108/eai.28-4-2025.2357973)** — EAI, 2025.
-- **[Pattern-Based Analysis of Stock Movements Using Candlestick Charting Techniques](https://doi.org/10.5220/0014180700004932)** — SCITEPRESS, 2025.
-- **[AI-Based Movie Recommendation System Using K-Nearest Neighbors and Collaborative Filtering](https://doi.org/10.1109/I3CTCON68242.2026.11507220)** — IEEE, 2026.
-
-## 05 / Certifications & open source
-
-- **[IBM DevOps and Software Engineering Professional Certificate](https://coursera.org/verify/professional-cert/K5VP5C1333YD)** — IBM / Coursera · October 2026 · 15 courses.
-- **Hacktoberfest 2025** — Open-source contributions.
-- **Project Morphes 2026** — Hackathon finalist.
-
-## 06 / Engineering philosophy
-
-> Understand the system before optimizing it.
-
-- **Fundamentals over frameworks:** understand the algorithms, abstractions and trade-offs behind the tools.
-- **Debugging before guessing:** investigate evidence, reproduce failures and isolate the root cause.
-- **Reliability by design:** treat testing, error handling and operational behavior as part of the application.
-- **Learn by building:** turn theoretical concepts into working systems and improve them through experimentation.
-
----
+![React](https://img.shields.io/badge/React-151922?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-151922?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Flutter](https://img.shields.io/badge/Flutter-151922?style=flat-square&logo=flutter&logoColor=54C5F8)
 
 <div align="center">
-
+   
 <sub>TB-01 · UNDER THE HOOD</sub>
 
 <b>Still curious. Still compiling.</b>
